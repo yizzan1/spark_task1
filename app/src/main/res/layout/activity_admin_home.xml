@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".AdminHomeActivity">
+
+    <!-- Logo ToySpark -->
+    <ImageView
+        android:id="@+id/logoToySpark"
+        android:layout_width="150dp"
+        android:layout_height="90dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="12dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter"
+        android:src="@drawable/toyspark_logo" />
+
+    <!-- Notification Icon -->
+    <ImageView
+        android:id="@+id/iconNotification"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="22dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="60dp"
+        android:src="@drawable/ic_notifications"
+        app:tint="@android:color/black" />
+
+    <!-- Settings Icon -->
+    <ImageView
+        android:id="@+id/iconSettings"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="22dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="20dp"
+        android:src="@drawable/ic_settings"
+        app:tint="@android:color/black" />
+
+    <!-- Add Button (Yellow Circle with Plus) -->
+    <FrameLayout
+        android:id="@+id/btnAddTask"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp"
+        android:background="@drawable/circle_yellow"
+        android:elevation="6dp">
+
+        <ImageView
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_add"
+            app:tint="@android:color/black" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/btnAddTask"
+        android:layout_marginTop="20dp">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/tasksRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="8dp"
+            android:clipToPadding="false"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/textNoTasks"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="No tasks yet. Tap '+' to add a new task."
+            android:textSize="16sp"
+            android:textColor="@android:color/darker_gray"
+            android:visibility="visible" />
+
+    </FrameLayout>
+
+</RelativeLayout>

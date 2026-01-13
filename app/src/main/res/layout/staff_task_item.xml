@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/taskCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    app:cardElevation="6dp"
+    app:cardCornerRadius="16dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:id="@+id/taskInfoLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_toStartOf="@+id/iconVerify"
+            android:layout_marginEnd="16dp"
+            android:layout_alignParentStart="true">
+
+            <!-- Existing Info Section (Unchanged) -->
+            <TextView
+                android:id="@+id/taskName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Task Name"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/taskDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="This is the detailed description of the task assigned by the admin."
+                android:textSize="14sp"
+                android:textColor="@android:color/darker_gray"
+                android:layout_marginBottom="12dp"
+                android:maxLines="3"
+                android:ellipsize="end" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="?android:attr/listDivider"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_calender"
+                    app:tint="#808080"
+                    android:layout_marginEnd="8dp"/>
+
+                <TextView
+                    android:id="@+id/taskDates"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Start Date: 01/01/2025\nDue Date: 02/01/2025"
+                    android:textColor="@android:color/black"/>
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_time"
+                    app:tint="#808080"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginStart="16dp"/>
+
+                <TextView
+                    android:id="@+id/taskTime"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="14:00"
+                    android:textColor="@android:color/black"/>
+            </LinearLayout>
+
+            <!-- ▼▼▼ NEW SECTION FOR UPLOAD ▼▼▼ -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="16dp"
+                android:gravity="center_vertical">
+
+                <Button
+                    android:id="@+id/btnUploadProof"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Upload Task"
+                    android:textSize="12sp"
+                    app:icon="@drawable/ic_upload" /> <!-- Make sure ic_upload exists in res/drawable -->
+
+                <!-- This ImageView will show a small preview of the uploaded image -->
+                <ImageView
+                    android:id="@+id/imageProofThumbnail"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="16dp"
+                    android:scaleType="centerCrop"
+                    android:visibility="gone"/> <!-- Initially hidden -->
+            </LinearLayout>
+            <!-- ▲▲▲ END OF NEW SECTION ▲▲▲ -->
+
+        </LinearLayout>
+
+        <!-- Verify Icon: Initially disabled -->
+        <ImageView
+            android:id="@+id/iconVerify"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:src="@drawable/ic_check"
+            android:padding="1dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Verify Task"
+            android:alpha="0.3"
+            android:enabled="false" /> <!-- Disabled by default -->
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

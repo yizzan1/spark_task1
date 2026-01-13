@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal">
+
+        <!-- Back button -->
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_arrow_back"
+            android:layout_gravity="start"
+            android:contentDescription="Back"
+            android:layout_marginBottom="10dp"
+            />
+
+        <!-- Logo -->
+        <ImageView
+            android:id="@+id/logoImage"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/toyspark_logo"
+            android:layout_marginTop="10dp"
+            android:contentDescription="ToySpark Logo" />
+
+        <!-- About Title -->
+        <TextView
+            android:id="@+id/aboutTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="About ToySpark"
+            android:textStyle="bold"
+            android:textColor="#FFD700"
+            android:textSize="16sp"
+            android:layout_marginTop="10dp" />
+
+        <!-- About Description -->
+        <TextView
+            android:id="@+id/aboutDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#000000"
+            android:textSize="14sp"
+            android:lineSpacingExtra="3dp"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="10dp"
+            android:text="Welcome to TOYSPARK! Your ultimate destination for high-quality baby gear, educational toys, and kids' playsets in Johor!
+At ToySpark,
+we believe in sparking joy, creativity, and learning through a wide range of carefully curated products for babies, toddlers, and young children.
+
+Explore our collection of premium strollers, baby carseat, baby cot, and essential accessories, designed for safety, comfort, and convenience. Looking for the perfect gift? Discover our fun and interactive toys, including musical instruments, puzzles, play kitchens, toy trucks, and robot toys—all crafted to inspire imagination and development.
+
+Why shop with us? Toyspark offers trusted brands, durable products, competitive prices, and fast shipping across Malaysia. Whether you’re a parent, educator, or gift-giver, we provide the best selection of baby and kids’ essentials to support your child’s early growth." />
+
+    </LinearLayout>
+</ScrollView>

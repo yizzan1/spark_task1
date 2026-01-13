@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema asas untuk aplikasi anda -->
+    <style name="Base.Theme.SparkTask" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Anda boleh menyesuaikan warna utama, dll. di sini jika perlu -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.SparkTask" parent="Base.Theme.SparkTask" />
+
+    <!-- =============================================================== -->
+    <!-- ##### TAMBAH BLOK KOD INI UNTUK MEMBETULKAN RALAT ##### -->
+    <!-- Tema khas ini digunakan oleh MainActivity untuk berfungsi sebagai Splash Screen -->
+    <style name="Theme.SparkTask.Splash" parent="Theme.SplashScreen">
+        <!-- Tetapkan warna latar belakang untuk splash screen -->
+        <item name="windowSplashScreenBackground">@android:color/white</item>
+
+        <!-- Tetapkan ikon yang akan dipaparkan di tengah-tengah -->
+        <!-- Pastikan anda mempunyai 'toyspark_logo' dalam folder res/drawable -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/toyspark_logo</item>
+
+        <!-- (Sangat disyorkan) Tetapkan tema aplikasi sebenar untuk peralihan yang lancar -->
+        <item name="postSplashScreenTheme">@style/Theme.SparkTask</item>
+    </style>
+    <!-- =============================================================== -->
+
+</resources>
